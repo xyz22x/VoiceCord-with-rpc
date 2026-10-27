@@ -1,3 +1,5 @@
+# DISCONTINUED
+
 # 22 BOT'S
 
 **Créditos ao criador original: https://github.com/SealedSaucer/Voicecord**
@@ -21,6 +23,7 @@ logo depois,vc verá 3 opções:
 
 aperte 2 para configurar o token da sua conta,id do servidor e id da call
 logo dps,volte e aperte 1 dnv e ja estara farmando
+
 
 
 
